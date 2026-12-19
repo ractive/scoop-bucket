@@ -1,16 +1,16 @@
 {
-  "version": "0.12.1",
+  "version": "0.13.0",
   "description": "Transfer files between HP 48 and 49G calculators and a computer over a serial cable",
   "homepage": "https://github.com/ractive/saturnus",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ractive/saturnus/releases/download/v0.12.1/satx-v0.12.1-x86_64-pc-windows-msvc.zip",
-      "hash": "7219827655ff349a4a11ed6361fd66cfa9920385a4bff849fcd0e7f670d1490b"
+      "url": "https://github.com/ractive/saturnus/releases/download/v0.13.0/satx-v0.13.0-x86_64-pc-windows-msvc.zip",
+      "hash": "702ee4db5e45c215bd46a11da9a1fe88f9206537584f4e6262547f9bf85b8009"
     },
     "arm64": {
-      "url": "https://github.com/ractive/saturnus/releases/download/v0.12.1/satx-v0.12.1-aarch64-pc-windows-msvc.zip",
-      "hash": "5abb3a5dc8e62087deaf33fb919184cdff78a3538c2180f16e354fdbd0932b23"
+      "url": "https://github.com/ractive/saturnus/releases/download/v0.13.0/satx-v0.13.0-aarch64-pc-windows-msvc.zip",
+      "hash": "5263cf08247b124d509113532fc3f323c3a00104683d91657eb94f13a624c26e"
     }
   },
   "bin": "satx.exe",
