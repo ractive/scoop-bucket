@@ -1,16 +1,16 @@
 {
-  "version": "0.12.1",
+  "version": "0.13.0",
   "description": "The Saturnus emulator of HP calculators on the command line: run ROMs, play key scripts, save screens, serve the serial port and the control API",
   "homepage": "https://github.com/ractive/saturnus",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ractive/saturnus/releases/download/v0.12.1/saturnus-v0.12.1-x86_64-pc-windows-msvc.zip",
-      "hash": "74650007c14c3a6c2fbcf614ff6d77f510cdfa29b378eabb128c8b577f76ed71"
+      "url": "https://github.com/ractive/saturnus/releases/download/v0.13.0/saturnus-v0.13.0-x86_64-pc-windows-msvc.zip",
+      "hash": "8c4f4ec9e090a37a13455acad5af71236c2857e513d4d4921a915d89401e4ff2"
     },
     "arm64": {
-      "url": "https://github.com/ractive/saturnus/releases/download/v0.12.1/saturnus-v0.12.1-aarch64-pc-windows-msvc.zip",
-      "hash": "36363ea3702e86c008905ea561feecfcb58884be6d13f522c943ab1dc2f62195"
+      "url": "https://github.com/ractive/saturnus/releases/download/v0.13.0/saturnus-v0.13.0-aarch64-pc-windows-msvc.zip",
+      "hash": "7f1dd5520173243a8499f9503aae4657fbd35f06b9782f8b05c3c3901144e97d"
     }
   },
   "bin": "saturnus.exe",
