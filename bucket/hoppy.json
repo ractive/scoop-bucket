@@ -1,16 +1,16 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "description": "CLI for bunny.net cloud and edge services",
   "homepage": "https://github.com/ractive/hoppy",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ractive/hoppy/releases/download/v0.10.0/hoppy-v0.10.0-x86_64-pc-windows-msvc.zip",
-      "hash": "65db49142a60a78dc7f2493d92ee2d156f38a49cff3670b2c69ebe0f21c58dd1"
+      "url": "https://github.com/ractive/hoppy/releases/download/v0.11.0/hoppy-v0.11.0-x86_64-pc-windows-msvc.zip",
+      "hash": "6d9d2697a0a9150efab01e7accb1384ccc814f41742d0891a5b4f9267960a148"
     },
     "arm64": {
-      "url": "https://github.com/ractive/hoppy/releases/download/v0.10.0/hoppy-v0.10.0-aarch64-pc-windows-msvc.zip",
-      "hash": "f0b7879f0263d9f4619c5ffc621ab903008d464e25e95dafec50f65b6dbd79b4"
+      "url": "https://github.com/ractive/hoppy/releases/download/v0.11.0/hoppy-v0.11.0-aarch64-pc-windows-msvc.zip",
+      "hash": "36797224672ff66a242c0836e65f44117b653e78e3218cfc115df01342c6c548"
     }
   },
   "bin": "hoppy.exe",
